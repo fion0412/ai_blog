@@ -297,9 +297,9 @@
           const walker = document.createTreeWalker(card, NodeFilter.SHOW_TEXT);
           let node;
           while ((node = walker.nextNode())) {
-            if (node.__baseHkdText === undefined && /HK\\$\\s*[\\d,]+/.test(node.nodeValue)) node.__baseHkdText = node.nodeValue;
+            if (node.__baseHkdText === undefined && /HK\$\s*[\d,]+/.test(node.nodeValue)) node.__baseHkdText = node.nodeValue;
             if (node.__baseHkdText !== undefined) {
-              node.nodeValue = node.__baseHkdText.replace(/HK\\$\\s*([\\d,]+)/g, (_, amount) => symbols[code] + formatter.format(Math.round(Number(amount.replace(/,/g, "")) * rates[code])));
+              node.nodeValue = node.__baseHkdText.replace(/HK\$\s*([\d,]+)/g, (_, amount) => symbols[code] + formatter.format(Math.round(Number(amount.replace(/,/g, "")) * rates[code])));
             }
           }
         });
