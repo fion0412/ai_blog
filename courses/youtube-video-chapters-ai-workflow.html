@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube影片章節怎麼加？用AI從逐字稿整理時間戳｜Smartech AI Academy</title>
+  <meta name="description" content="YouTube 影片章節要從真實時間碼整理：AI可協助分段與命名，但需回看片段核對。本文說明00:00、三個時間戳與每段至少10秒的官方規則，附六組原創提示詞。" />
+  <meta name="keywords" content="YouTube影片章節,YouTube時間戳,AI整理逐字稿,YouTube Studio,Fion Tan,Smartech AI Academy" />
+  <meta name="author" content="Fion Tan" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <link rel="canonical" href="https://fion0412.github.io/ai_blog/courses/youtube-video-chapters-ai-workflow.html" />
+  <meta property="og:type" content="article" /><meta property="og:locale" content="zh_HK" /><meta property="og:site_name" content="Smartech AI Academy" />
+  <meta property="og:title" content="YouTube影片章節怎麼加？用AI從逐字稿整理時間戳｜Smartech AI Academy" /><meta property="og:description" content="YouTube 影片章節要從真實時間碼整理：AI可協助分段與命名，但需回看片段核對。本文說明00:00、三個時間戳與每段至少10秒的官方規則，附六組原創提示詞。" /><meta property="og:url" content="https://fion0412.github.io/ai_blog/courses/youtube-video-chapters-ai-workflow.html" /><meta property="og:image" content="https://fion0412.github.io/ai_blog/assets/fion-hero.png" />
+  <meta property="article:author" content="Fion Tan" /><meta property="article:published_time" content="2026-12-10T09:00:00+08:00" /><meta property="article:modified_time" content="2026-12-10T09:00:00+08:00" />
+  <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="YouTube影片章節怎麼加？AI整理時間戳" /><meta name="twitter:description" content="把逐字稿整理成章節草案，再逐個回看片段核對時間戳。" /><meta name="twitter:image" content="https://fion0412.github.io/ai_blog/assets/fion-hero.png" />
+  <link rel="stylesheet" href="./course.css" />
+  <style>@media(max-width:700px){.course-layout{grid-template-columns:minmax(0,1fr)}.article-content{min-width:0;overflow-wrap:anywhere}.article-content pre{overflow-wrap:anywhere}.article-sidebar{min-width:0}}</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fion0412.github.io/ai_blog/#organization","name":"Smartech AI Academy","url":"https://fion0412.github.io/ai_blog/","logo":"https://fion0412.github.io/ai_blog/assets/smartech-ai-mark.png"},{"@type":"Person","@id":"https://fion0412.github.io/ai_blog/#fion-tan","name":"Fion Tan","worksFor":{"@id":"https://fion0412.github.io/ai_blog/#organization"}},{"@type":"BlogPosting","headline":"YouTube影片章節怎麼加？用AI從逐字稿整理時間戳","description":"教新手以帶時間碼的逐字稿整理 YouTube 影片章節，人工核實起點，再依官方規則放入影片說明欄。","url":"https://fion0412.github.io/ai_blog/courses/youtube-video-chapters-ai-workflow.html","mainEntityOfPage":"https://fion0412.github.io/ai_blog/courses/youtube-video-chapters-ai-workflow.html","datePublished":"2026-12-10","dateModified":"2026-12-10","inLanguage":"zh-Hant-HK","author":{"@id":"https://fion0412.github.io/ai_blog/#fion-tan"},"publisher":{"@id":"https://fion0412.github.io/ai_blog/#organization"},"keywords":["YouTube影片章節","YouTube時間戳","AI逐字稿","YouTube Studio","影片說明欄"],"articleSection":"YouTube 教程"},{"@type":"HowTo","name":"用 AI 草擬並核對 YouTube 影片章節","description":"以有時間碼的逐字稿整理章節候選，再回看片段核實並新增至 YouTube 影片說明欄。","step":[{"@type":"HowToStep","name":"取得有時間碼的逐字稿","text":"準備可對照影片時間的逐字稿或字幕，沒有時間碼時先人工記錄，不讓 AI 猜時間。"},{"@type":"HowToStep","name":"按主題轉折整理章節","text":"找出觀眾目標、問題或示範步驟改變的位置，選擇有意義的章節起點。"},{"@type":"HowToStep","name":"人工核對時間和標題","text":"逐個跳到時間點檢查，確認標題準確且符合 YouTube 章節格式要求。"},{"@type":"HowToStep","name":"在 YouTube Studio 儲存並測試","text":"在影片說明欄貼上時間戳和標題，儲存後用播放器逐個測試跳轉。"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"YouTube 影片章節一定要自己新增嗎？","acceptedAnswer":{"@type":"Answer","text":"不一定。YouTube 可在符合資格時自動建立章節，也可自行在說明欄加入時間戳；手動章節會覆寫自動章節。"}},{"@type":"Question","name":"每個影片章節需要符合什麼格式？","acceptedAnswer":{"@type":"Answer","text":"官方要求第一個時間戳從 00:00 開始、至少列出三個依時間先後排列的時間戳，而且每個章節至少 10 秒。"}},{"@type":"Question","name":"只有逐字稿、沒有時間碼，可以叫 AI 估時間嗎？","acceptedAnswer":{"@type":"Answer","text":"不要把估算時間直接當成可發布時間戳。先取得帶時間碼的逐字稿，或人工回看影片記錄每段起點，再讓 AI 整理和檢查。"}},{"@type":"Question","name":"為什麼我加了章節，播放器仍然沒有顯示？","acceptedAnswer":{"@type":"Answer","text":"檢查時間戳格式和順序、首個時間戳、章節數與長度；也要留意頻道功能資格、未解除警告或內容適用性等限制。"}},{"@type":"Question","name":"章節標題可以加入搜尋關鍵詞嗎？","acceptedAnswer":{"@type":"Answer","text":"可以自然描述段落主題，但應準確反映實際內容。避免堆砌關鍵詞、誇張承諾或讓觀眾誤以為影片包含沒有呈現的內容。"}}]}]}</script>
+</head>
+<body>
+<header class="course-header"><a class="course-brand" href="../index.html" aria-label="返回 Smartech AI 首页"><span class="brand-plane" aria-hidden="true"><img src="../assets/smartech-ai-mark.png" alt="" /></span><span><strong>Smartech AI</strong><small>Academy</small></span></a><button class="mobile-nav-button" id="courseMenuButton" type="button" aria-label="打开导航" aria-expanded="false">☰</button><nav class="course-nav" id="courseNav" aria-label="文章导航"><a href="../index.html">工具导航</a><a href="../courses.html">我的课程</a><a href="../blog.html">我的Blog</a><a class="active" href="#direct-answer">视频章节</a><a href="#faq">常见问题</a></nav><button class="theme-toggle" id="courseThemeToggle" type="button" aria-label="切换深浅主题">☾</button></header>
+<main class="course-layout"><article class="article-content">
+<nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span>/</span><a href="../blog.html">我的Blog</a><span>/</span><span>YouTube 视频章节</span></nav>
+<header class="article-hero"><p class="eyebrow">YOUTUBE · VIDEO CHAPTERS</p><h1>YouTube影片章節怎麼加？用 AI 從逐字稿整理時間戳</h1><p class="article-deck">讓章節標記真正對應影片內容：先用 AI 整理候選，再回看片段核實每個時間點。</p><div class="article-meta"><span>作者：<strong>Fion Tan</strong></span><span>发布方：<strong>Smartech AI Academy</strong></span><span>发布：<time datetime="2026-12-10">2026年12月10日</time></span><span>更新：<time datetime="2026-12-10">2026年12月10日</time></span></div><div class="disclosure"><strong>内容说明：</strong>本文由 Smartech AI Academy 编辑，使用 AI 辅助整理并由作者复核；包含 6 组原创提示词，不含联盟推广链接，也不承诺排名、观看量或频道增长。平台功能与资格可能调整，本文于 2026年12月10日核对 YouTube 官方说明。</div></header>
+<section class="answer-box" id="direct-answer"><h2>先给你直接答案</h2><p>把影片逐字稿连同时间码交给 AI 产生章节草案，再回看片段确认每个起点；依 YouTube 规则检查 00:00、至少三个时间戳和每段十秒。</p></section>
+<section><h2>先准备真实时间码</h2><p>AI 适合归纳主题、合并重复段落和拟标题，但影片章节必须能让观众跳到正确位置。因此，输入应是带时间码的逐字稿或字幕；只有纯文字时，先在播放器回看并记录章节边界，不要让模型估一个看似精确的时间。</p><div class="note"><strong>章节点格式示例（仅示范排版）：</strong><br><code>00:00 开场：这支影片解决什么问题</code><br><code>00:42 第一步：先准备哪些资料</code><br><code>02:15 实际操作与常见错误</code></div></section>
+<section><h2>需要的工具与资料</h2><div class="table-wrap"><table><thead><tr><th>工具／资料</th><th>用途</th><th>核对重点</th></tr></thead><tbody><tr><td>YouTube Studio</td><td>编辑影片说明和保存章节</td><td>确认编辑的是正确影片</td></tr><tr><td>带时间码的逐字稿</td><td>寻找主题转换和对应起点</td><td>时间码能回到实际画面</td></tr><tr><td>AI 助手</td><td>整理章节候选、标题和格式</td><td>不得擅自补造或挪动时间</td></tr><tr><td>影片播放器</td><td>逐段抽查跳转位置</td><td>声音、画面和标题一致</td></tr></tbody></table></div></section>
+<section><h2>六步制作并发布影片章节</h2>
+<h3>1. 取得有时间码的逐字稿</h3><p>可以使用已经校对的字幕时间轴，或边看影片边记录关键转折。先确认影片总长度，避免章节时间超出片长。自动转录可能将专有名词或断句识别错误，时间点仍要回看。</p>
+<h3>2. 依据观众任务寻找段落转折</h3><p>把「问题提出、概念说明、步骤演示、结果检查、限制条件」等实际内容作为线索。不是每句话都要一个章节；一个章节应概括一段有意义的内容，便于观众理解视频结构。</p>
+<h3>3. 让 AI 只提出候选时间点</h3><p>将逐字稿、时间码和观众目标交给模型，请它列出原文证据和待核实项。要求保留输入时间码；若章节边界在两段之间，先回看片段，再决定精确起点。</p>
+<h3>4. 写准确、可扫读的标题</h3><p>标题直接说明这一段讲什么，例如「检查自动字幕的时间轴」。避免只写「重点来了」等无信息标题，也不要用夸张承诺或塞入与该段无关的关键词。</p>
+<h3>5. 按官方格式检查清单复核</h3><ul class="check-list"><li>第一个时间戳从 <strong>00:00</strong> 开始。</li><li>至少列出 <strong>3 个</strong>时间戳，且按先后顺序排列。</li><li>每个章节至少 <strong>10 秒</strong>；连同影片结尾一起检查最后一段时长。</li><li>每个时间点都能跳到与标题相符的内容；没有重复、倒序或超出片长的时间码。</li></ul><p>前三项是 YouTube 官方手动章节要求。若章节未显示，也要检查功能资格、频道状态及视频是否适用，不能只反复改标题。</p>
+<h3>6. 在 YouTube Studio 保存并实际测试</h3><p>进入 YouTube Studio 的「内容」，打开影片详情，将核对后的时间戳和标题放入说明栏并保存。回到播放器逐个点选章节，检查是否落在正确画面。自行添加的章节会取代自动建立的章节；符合条件时也可以选择允许自动章节。</p></section>
+<section><h2>六组可以直接复制的原创提示词</h2><p>把方括号替换为自己的资料。提示词要求保留时间证据；输出草案仍须由创作者实际回看片段。</p>
+<h3>提示詞一：先找章節邊界</h3><div class="prompt-box"><button class="copy-prompt" type="button">複製提示詞</button><pre>你是影片編輯助理。請依照以下帶時間碼的逐字稿，提出 4 至 8 個章節起點候選。逐字稿：[貼上時間碼與內容]。每個候選請列：時間碼、該段在回答的觀眾問題、起點附近的原文證據、建議章節標題。只可使用輸入中存在的時間碼，不得推算或改寫時間；若證據不足，標示「需回看片段」。</pre></div>
+<h3>提示詞二：整理時間碼，不改動來源</h3><div class="prompt-box"><button class="copy-prompt" type="button">複製提示詞</button><pre>請把這份章節草案整理成時間遞增的清單：[貼上草案]。保留每個原始時間碼，另加一欄指出是否疑似重複、倒序或過於接近。不可自行修正時間；有疑問列出原因並要求我回看片段。</pre></div>
+<h3>提示詞三：讓標題清楚而準確</h3><div class="prompt-box"><button class="copy-prompt" type="button">複製提示詞</button><pre>請根據每個章節的實際逐字稿，為以下章節寫 3 個簡短、清楚的標題：[貼上時間碼、段落原文]。標題要說明觀眾會看到什麼，不用誇張語氣、不加入未出現的功能或結論，也不要重複堆疊關鍵詞。</pre></div>
+<h3>提示詞四：檢查最短章節時長</h3><div class="prompt-box"><button class="copy-prompt" type="button">複製提示詞</button><pre>請按影片總長度 [填寫總長] 檢查這份章節起點：[貼上清單]。依相鄰起點及影片結尾計算每段長度，列出起點、下一起點、時長和檢查結果。標記少於 10 秒、超出影片長度、倒序或格式異常的項目，不要代替我修改時間。</pre></div>
+<h3>提示詞五：按觀眾任務重組章節</h3><div class="prompt-box"><button class="copy-prompt" type="button">複製提示詞</button><pre>觀眾看這支影片想完成：[填寫任務]。請檢視目前章節：[貼上時間碼、標題、對應原文]。指出哪些章節過碎、哪些涵蓋多個主題，提出更容易導覽的合併建議；保留原時間碼並列出需要我回看確認的位置。</pre></div>
+<h3>提示詞六：產生可貼到說明欄的版本</h3><div class="prompt-box"><button class="copy-prompt" type="button">複製提示詞</button><pre>請把已由我人工核對的資料轉成 YouTube 說明欄章節格式：[貼上時間碼、最終標題]。只做排版，不改動時間碼或標題。另檢查是否從 00:00 開始、至少三個時間戳、時間遞增，以及每段是否至少 10 秒；無法判定處標示「人工確認」，不要自行補值。</pre></div></section>
+<section><h2>发布前的风险与合规检查</h2><ul class="check-list"><li>不要把模型估算的时间码当成事实；逐一用视频播放器核对。</li><li>章节标题应忠实反映片段内容，避免误导观众或承诺未展示的结果。</li><li>第三方逐字稿、节目片段和音乐须确认使用权限；不要将别人的字幕原文作为自己的内容发布。</li><li>章节功能并非所有频道或影片都一定适用；资格和功能可能变化，以 YouTube Studio 与官方说明为准。</li><li>不要把章节与搜索排名、观看量或收入保证挂钩。</li></ul></section>
+<section><h2>官方资料与延伸阅读</h2><ul><li><a href="https://support.google.com/youtube/answer/9884579?hl=zh-Hant" target="_blank" rel="noopener noreferrer">YouTube 说明：影片章节</a>（格式、手动添加与自动章节资格）</li><li><a href="https://support.google.com/youtubecreatorstudio/answer/57404?co=GENIE%3DDesktop&hl=zh-Hant" target="_blank" rel="noopener noreferrer">YouTube Studio 帮助：编辑影片设定</a>（影片详情、说明栏与自动章节选项）</li></ul></section>
+<section id="faq"><h2>常见问题</h2><details class="faq-item"><summary>YouTube 影片章節一定要自己新增嗎？</summary><p>不一定。YouTube 可在符合資格時自動建立章節，也可自行在說明欄加入時間戳；手動章節會覆寫自動章節。</p></details>
+<details class="faq-item"><summary>每個影片章節需要符合什麼格式？</summary><p>官方要求第一個時間戳從 00:00 開始、至少列出三個依時間先後排列的時間戳，而且每個章節至少 10 秒。</p></details>
+<details class="faq-item"><summary>只有逐字稿、沒有時間碼，可以叫 AI 估時間嗎？</summary><p>不要把估算時間直接當成可發布時間戳。先取得帶時間碼的逐字稿，或人工回看影片記錄每段起點，再讓 AI 整理和檢查。</p></details>
+<details class="faq-item"><summary>為什麼我加了章節，播放器仍然沒有顯示？</summary><p>檢查時間戳格式和順序、首個時間戳、章節數與長度；也要留意頻道功能資格、未解除警告或內容適用性等限制。</p></details>
+<details class="faq-item"><summary>章節標題可以加入搜尋關鍵詞嗎？</summary><p>可以自然描述段落主題，但應準確反映實際內容。避免堆砌關鍵詞、誇張承諾或讓觀眾誤以為影片包含沒有呈現的內容。</p></details></section>
+<section><h2>结论与下一步</h2><p>把 AI 当作逐字稿整理助手，而不是时间码来源：先准备真实时间轴，再由 AI 找边界、拟标题并检查格式，最后回到 YouTube Studio 保存和试听画面。Smartech AI Academy 与 Fion Tan 建议你先挑一支已发布的视频，按官方规则核对一遍，再把确认过的流程作为下一次发布清单。</p></section>
+</article>
+<aside class="article-sidebar"><div class="sidebar-card"><strong>本文目录</strong><nav id="tableOfContents"><a href="#direct-answer">先看答案</a><a href="#faq">常见问题</a></nav></div><div class="sidebar-card"><strong>继续阅读</strong><a href="./youtube-shopping-product-tags.html">YouTube Shopping 商品标签指南 →</a><a href="./youtube-end-screen-viewer-path.html">YouTube 结尾画面设计 →</a><a href="../blog.html">浏览全部文章 →</a></div></aside>
+</main>
+<footer class="course-footer"><a href="../index.html">Smartech AI Academy · Fion Tan</a><span>AI 辅助内容；无联盟推广链接；不承诺观看量、排名或收入。</span></footer>
+<button class="back-top" id="courseBackTop" type="button" aria-label="返回页面顶部">↑</button>
+<script src="./course.js"></script>
+</body>
+</html>
