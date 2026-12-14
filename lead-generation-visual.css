@@ -10,3 +10,7 @@
 .lead-funnel-caption{position:absolute;right:5%;bottom:4%;padding:7px 10px;border:1px solid rgba(255,255,255,.15);border-radius:8px;background:rgba(10,22,39,.78);color:#f6fbff;font:800 9px/1.2 Manrope,"Noto Sans SC",sans-serif;letter-spacing:.1em;white-space:nowrap}
 @media(max-width:650px){.lead-hero-visual>img{aspect-ratio:16/9}.screen-logo{border-radius:5px}.lead-funnel-caption{right:3%;bottom:3%;padding:5px 6px;font-size:6px}}
 
+.service-card#automated-lead-generation .service-cover h3{max-width:56%}
+.service-card#automated-lead-generation .service-cover .lead-screen-logos{left:61.8%;top:57.7%;width:30%;height:10.5%;z-index:2}
+@media(max-width:650px){.service-card#automated-lead-generation .service-cover .lead-screen-logos{left:61.8%;top:57.7%;width:30%;height:10.5%}}
+
