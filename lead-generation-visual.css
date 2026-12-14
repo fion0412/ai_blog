@@ -17,3 +17,5 @@
 .service-card#personal-digital-employee .service-cover h3{align-self:flex-start;max-width:46%;line-height:1.12;text-wrap:balance}
 @media(max-width:650px){.service-card#personal-digital-employee .service-cover h3{max-width:46%}}
 
+.service-card#personal-digital-employee .service-cover h3{transform:translateY(10px)}
+
