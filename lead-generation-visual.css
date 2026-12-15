@@ -17,5 +17,6 @@
 .service-card#personal-digital-employee .service-cover h3{align-self:flex-start;max-width:46%;line-height:1.12;text-wrap:balance}
 @media(max-width:650px){.service-card#personal-digital-employee .service-cover h3{max-width:46%}}
 
-.service-card#personal-digital-employee .service-cover h3{transform:translateY(10px)}
-
+.service-card#personal-digital-employee .service-cover h3{position:absolute;top:57%;left:23px;max-width:56%;margin:0;transform:none;text-shadow:0 2px 4px #081629,0 0 12px rgba(4,15,32,.85)}
+.service-card#personal-digital-employee .service-cover .service-cover-brand{position:absolute;left:23px;bottom:12px}
+@media(max-width:650px){.service-card#personal-digital-employee .service-cover h3{left:18px;top:56%;max-width:58%}.service-card#personal-digital-employee .service-cover .service-cover-brand{left:18px;bottom:9px}}
